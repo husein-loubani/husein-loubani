@@ -1,95 +1,92 @@
-<h1 align="center"><a href="https://peterhan.dev">Hello World, I'm Hussein 👋</a></h1>
+<a href="https://husein-loubani.github.io/"><img src="assets/banner.svg" width="100%" alt="Hussein Loubani, AI engineer for 3D vision and robotics. A LiDAR sweep builds a point cloud city, then 3D building models draw over it."></a>
 
-<p>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=husein-loubani" alt="Visitor Badge" />
+<p align="center">
+  <a href="https://husein-loubani.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-0B0D0A?style=for-the-badge&logo=googlechrome&logoColor=97BF0D"></a>
+  <a href="https://www.linkedin.com/in/hussein-loubani/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B0D0A?style=for-the-badge&logo=linkedin&logoColor=97BF0D"></a>
+  <a href="https://scholar.google.com/citations?user=xvFTA5UAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-0B0D0A?style=for-the-badge&logo=googlescholar&logoColor=97BF0D"></a>
+  <a href="https://orcid.org/0009-0005-0228-649X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0B0D0A?style=for-the-badge&logo=orcid&logoColor=97BF0D"></a>
+  <a href="mailto:hussein_lobs@outlook.com"><img alt="Email" src="https://img.shields.io/badge/Email-97BF0D?style=for-the-badge&logo=maildotru&logoColor=050505"></a>
 </p>
 
-    class PhDResearcher:
-    
-        def __init__(self):
-            self.name = "Hussein Loubani"
-            self.role = "🧠 PhD Researcher"
-            self.focus = "🤖 AI & Computer Vision"
-            self.domain = "🏎 Robotics & Autonomous Driving"
-            self.affiliation = "🔬 CIAD Lab @ UTBM – France"
-    
-        def say_hi(self):
-            print("Thanks for visiting! Let's build intelligent systems together.")
-    
-    
-    me = PhDResearcher()
-    me.say_hi()
+<img src="assets/h-about.svg" width="100%" alt="Hello">
 
-<p>
-  <a href="https://github.com/husein-loubani" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/hussein-loubani/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://medium.com/@hussein_lobs" target="_blank"><img alt="Medium" src="https://img.shields.io/badge/Medium-%2312100E.svg?&style=for-the-badge&logo=medium&logoColor=white" /></a>
-  <a href="mailto:hussein_lobs@outlook.com" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Email-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://scholar.google.com/citations?user=xvFTA5UAAAAJ&hl=en" target="_blank"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-4285F4.svg?&style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
-  <a href="https://husein-loubani.github.io" target="_blank"><img alt="Website" src="https://img.shields.io/badge/Website-000000.svg?&style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://hal.science/user/index" target="_blank"><img alt="HAL" src="https://img.shields.io/badge/HAL-003A63.svg?&style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjQwIiBmaWxsPSIjZmZmZmZmIiBzdHJva2U9IiMwMDNhNjMiIHN0cm9rZS13aWR0aD0iMTUiLz48L3N2Zz4=" /></a>
-  <a href="https://drive.google.com/file/d/1wuHkYWU0o-4GvJ_LlB6CL9WyrrTLahAN/view?usp=sharing" target="_blank"><img alt="Resume" src="https://img.shields.io/badge/Resume-4CAF50.svg?&style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
+I am an AI engineer with a PhD in 3D computer vision from CIAD Lab at UTBM in France. My thesis built a pipeline turning 360° images and LiDAR scans into virtual cities, so autonomous vehicles train and test there before they reach a real street. I also speak at conferences about reliable AI agents, and I am open to AI engineer and research roles.
+
+<img src="assets/numbers.svg" width="100%" alt="3 years of PhD research, 2 peer-reviewed papers, 8 conference talks, 6 countries on stage">
+
+<img src="assets/h-research.svg" width="100%" alt="Research">
+
+My PhD follows one path from raw sensor data to a city you drive through in simulation. The figure below is the graphical abstract of the thesis, and each step runs in order.
+
+<img src="assets/graphical-abstract.svg" width="100%" alt="Graphical abstract: scan the street with a 360° camera and a LiDAR, segment every point, reconstruct 3D building models, and simulate a virtual city for autonomous vehicles.">
+
+<p align="center">
+  <a href="https://github.com/husein-loubani/SEGMVVS-360"><img src="assets/research-tracking.svg" width="49.5%" alt="ICRA 2026: tracking 360° cameras in city models"></a>
+  <a href="#publications"><img src="assets/research-review.svg" width="49.5%" alt="Remote Sensing 2026: reviewing 3D building reconstruction"></a>
+</p>
+<p align="center">
+  <a href="#publications"><img src="assets/research-gear.svg" width="49.5%" alt="VISAPP 2027: aligning panoramas with 3D buildings"></a>
+  <a href="https://github.com/husein-loubani/franka-pose-estimation"><img src="assets/research-tactile.svg" width="49.5%" alt="MSc thesis: detecting slip from touch and vision"></a>
 </p>
 
----
+<a id="publications"></a>
+<img src="assets/h-papers.svg" width="100%" alt="Publications">
 
-<h3>🛠 Programming Languages</h3>
-<p>
-  <a><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
-  <a><img alt="Java" src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" /></a>
-  <a><img alt="C/C++" src="https://img.shields.io/badge/C/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /></a>
+| Year | Paper | Venue | Status |
+|:--|:--|:--|:--|
+| 2026 | LoD2 3D Building Reconstruction: A Review of Traditional, Deep Learning, and Hybrid Methods<br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | Remote Sensing (MDPI) | Accepted |
+| 2026 | Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions<br><sub>H. Loubani and co-authors · <a href="https://github.com/husein-loubani/SEGMVVS-360">code</a></sub> | IEEE ICRA 2026, Vienna | Presented |
+| 2027 | GEAR: aligning real panoramas with 3D city models<br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | VISAPP 2027 | Under review |
+| 2026 | Active learning for organic photovoltaics<br><sub>M. Almalki, H. Loubani, Y.-A. Chapuis</sub> | Manuscript for ACS Omega | In preparation |
+
+<img src="assets/h-projects.svg" width="100%" alt="Projects">
+
+<p align="center">
+  <a href="https://github.com/husein-loubani/SEGMVVS-360"><img src="assets/project-segmvvs.svg" width="49.5%" alt="SEGMVVS-360: code for my ICRA 2026 paper on 360° visual tracking in lightweight 3D building models"></a>
+  <a href="https://github.com/husein-loubani/research-paper-triage"><img src="assets/project-triage.svg" width="49.5%" alt="research-paper-triage: an AI agent built with Google ADK and Gemini to rank arXiv papers"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/husein-loubani/driving-scene-multitask"><img src="assets/project-driving.svg" width="49.5%" alt="driving-scene-multitask: traffic sign detection and road segmentation in one network"></a>
+  <a href="https://github.com/husein-loubani/franka-pose-estimation"><img src="assets/project-franka.svg" width="49.5%" alt="franka-pose-estimation: visuo-tactile slip detection on a Franka arm"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/husein-loubani/Lidar-Super-Resolution-for-Ground-Vehicles"><img src="assets/project-lidar.svg" width="49.5%" alt="Lidar-Super-Resolution: a CNN turns sparse LiDAR scans into dense ones"></a>
+  <a href="https://github.com/husein-loubani/casting-defect-inspection"><img src="assets/project-casting.svg" width="49.5%" alt="casting-defect-inspection: classical image processing for quality control"></a>
 </p>
 
-<h3>🧰 Libraries & Frameworks</h3>
-<p>
-  <a><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" /></a>
-  <a><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" /></a>
-  <a><img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" /></a>
-  <a><img alt="SciPy" src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" /></a>
-  <a><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /></a>
+<img src="assets/h-toolbox.svg" width="100%" alt="Toolbox">
+
+<img src="assets/toolbox.svg" width="100%" alt="Vision and 3D: 3D building reconstruction, 2D/3D alignment, semantic segmentation, 360° vision, LiDAR point clouds, visual tracking, 6D pose estimation, OpenCV. ML and AI: PyTorch, TensorFlow, deep learning, LSTM and GRU, LLM applications, RAG with LangChain, AI agents with Google ADK, Gaussian processes. Robotics: ROS, Franka Emika Panda, PyBullet, visuo-tactile sensing, mobile robotics, vision-based control. Software: Python, JavaScript, React, Angular, Git, Linux, Google Cloud, Gradio.">
+
+<img src="assets/h-path.svg" width="100%" alt="Path">
+
+| When | Role | Where | What I did |
+|:--|:--|:--|:--|
+| 2023 to 2026 | Doctoral researcher | CIAD Lab, UTBM, Montbéliard | Built an end-to-end pipeline for 2D/3D alignment, 3D building reconstruction and semantic enrichment from camera and LiDAR data on the MOBILITECH platform. |
+| 2024 to 2026 | Teaching fellow | UTBM, Belfort | Taught image processing, mobile robotics and vision-based control to engineering students. |
+| 2023 | Computer vision and robotics engineer | ImViA Lab, Le Creusot | Fused tactile and visual data with LSTM and GRU models, then moved them from PyBullet to a real Franka Emika Panda arm on ROS. |
+| 2021 | Web and mobile app developer | Career Orientation and Readiness, Beirut | Built web interfaces and single-page apps with React and Angular. |
+
+| Years | Degree | School |
+|:--|:--|:--|
+| 2023 to 2026 | PhD in computer science | UTBM, CIAD Lab, France. Supervised by Dr. Nathan Crombez, Jocelyn Buisson and Prof. Yassine Ruichek. |
+| 2025 to now | Data science and AI engineering | Turing College, full scholarship |
+| 2021 to 2023 | MSc in computer vision and robotics (VIBOT) | Université Bourgogne Europe, Le Creusot |
+| 2018 to 2021 | BSc in computer engineering | Lebanese International University, Beirut |
+
+<img src="assets/h-talks.svg" width="100%" alt="Talks">
+
+<img src="assets/talks.svg" width="100%" alt="2026 talks: Build Stuff in Vilnius, FOST and Apidays in Paris, iSAQB Software Architecture Gathering in Berlin, IEEE ICRA in Vienna. Also on stage at Voxxed Days Luxembourg, Apidays Munich, DutchAICon, JCON OpenBlend Slovenia, Apidays Paris 2025 and GreenIO 2023.">
+
+I am also lead organizer and co-founder of GDG on Campus UTBM, and I helped select talks for DevFest Dijon.
+
+<img src="assets/h-contact.svg" width="100%" alt="Contact">
+
+I am open to AI engineer and research roles in 3D vision, perception and AI agents. Write to me at <a href="mailto:hussein_lobs@outlook.com">hussein_lobs@outlook.com</a> or on <a href="https://www.linkedin.com/in/hussein-loubani/">LinkedIn</a>.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/husein-loubani/husein-loubani/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/husein-loubani/husein-loubani/output/snake.svg" width="100%" alt="Contribution graph animated as a snake">
+  </picture>
 </p>
-
-<h3>🔧 Tools & Platforms</h3>
-<p>
-  <a><img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /></a>
-  <a><img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></a>
-  <a><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /></a>
-  <a><img alt="Unity" src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" /></a>
-  <a><img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /></a>
-</p>
-
-<h3>🤖 Robotics & Simulation</h3>
-<p>
-  <a><img alt="ROS" src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" /></a>
-  <a><img alt="Gazebo" src="https://img.shields.io/badge/Gazebo-555555?style=for-the-badge&logo=ghost&logoColor=white" /></a>
-  <a><img alt="PyBullet" src="https://img.shields.io/badge/PyBullet-9C27B0?style=for-the-badge&logo=python&logoColor=white" /></a>
-  <a><img alt="PCL" src="https://img.shields.io/badge/PCL-4285F4?style=for-the-badge&logo=pointy&logoColor=white" /></a>
-  <a><img alt="CGAL" src="https://img.shields.io/badge/CGAL-6E4D73?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
-</p>
-
-<h3>📌 Domains of Expertise</h3>
-<p>
-  <a><img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-00C853?style=for-the-badge&logo=google&logoColor=white" /></a>
-  <a><img alt="Artificial Intelligence" src="https://img.shields.io/badge/Artificial%20Intelligence-AA00FF?style=for-the-badge&logo=openai&logoColor=white" /></a>
-  <a><img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-3949AB?style=for-the-badge&logo=visualstudiocode&logoColor=white" /></a>
-  <a><img alt="Natural Language Processing" src="https://img.shields.io/badge/NLP-F48FB1?style=for-the-badge&logo=huggingface&logoColor=white" /></a>
-  <a><img alt="3D Reconstruction" src="https://img.shields.io/badge/3D%20Reconstruction-607D8B?style=for-the-badge&logo=three.js&logoColor=white" /></a>
-  <a><img alt="Robotics" src="https://img.shields.io/badge/Robotics-7C4DFF?style=for-the-badge&logo=robotframework&logoColor=white" /></a>
-  <a><img alt="Autonomous Driving" src="https://img.shields.io/badge/Autonomous%20Driving-009688?style=for-the-badge&logo=car&logoColor=white" /></a>
-  <a><img alt="Research" src="https://img.shields.io/badge/Research-3F51B5?style=for-the-badge&logo=readthedocs&logoColor=white" /></a>
-  <a><img alt="Data Alignment" src="https://img.shields.io/badge/Data%20Alignment-1976D2?style=for-the-badge&logo=databricks&logoColor=white" /></a>
-</p>
-
----
-
-<h3>📊 GitHub Stats</h3>
-
-<div style="display: flex; gap: 0.5rem; flex-wrap: nowrap; align-items: flex-start;">
-  <a href="https://github.com/husein-loubani" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api?username=husein-loubani&show_icons=true&theme=tokyonight&hide_title=true" alt="GitHub Stats" height="150" />
-  </a>
-  <a href="https://github.com/husein-loubani" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=husein-loubani&layout=compact&theme=tokyonight" alt="Top Languages" height="150" />
-  </a>
-</div>
-
