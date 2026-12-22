@@ -34,7 +34,7 @@ My PhD follows one path from raw sensor data to a city you drive through in simu
 
 | Year | Paper | Venue | Status |
 |:--|:--|:--|:--|
-| 2026 | LoD2 3D Building Reconstruction: A Review of Traditional, Deep Learning, and Hybrid Methods<br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | Remote Sensing (MDPI) | Accepted |
+| 2026 | <a href="https://doi.org/10.3390/rs18234033">LoD2 3D Building Reconstruction: A Review of Traditional, Deep Learning, and Hybrid Methods</a><br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | Remote Sensing (MDPI) | Published |
 | 2026 | Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions<br><sub>H. Loubani and co-authors · <a href="https://github.com/husein-loubani/SEGMVVS-360">code</a></sub> | IEEE ICRA 2026, Vienna | Presented |
 | 2027 | GEAR: aligning real panoramas with 3D city models<br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | VISAPP 2027 | Under review |
 | 2026 | Active learning for organic photovoltaics<br><sub>M. Almalki, H. Loubani, Y.-A. Chapuis</sub> | Manuscript for ACS Omega | In preparation |
