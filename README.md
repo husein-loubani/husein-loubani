@@ -1,4 +1,4 @@
-<a href="https://husein-loubani.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Hussein Loubani, AI engineer for 3D vision and robotics. A LiDAR sweep builds a point cloud city, then 3D building models draw over it."></a>
+<a href="https://husein-loubani.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Hussein Loubani, computer vision, robotics and AI engineer. A LiDAR sweep builds a point cloud city, then 3D building models draw over it."></a>
 
 <p align="center">
   <a href="https://husein-loubani.vercel.app/"><img alt="Website" src="https://img.shields.io/badge/Website-0B0D0A?style=for-the-badge&logo=googlechrome&logoColor=97BF0D"></a>
@@ -10,7 +10,7 @@
 
 <img src="assets/h-about.svg" width="100%" alt="Hello">
 
-I am an AI engineer with a PhD in 3D computer vision from CIAD Lab at UTBM in France. My thesis built a pipeline turning 360° images and LiDAR scans into virtual cities, so autonomous vehicles train and test there before they reach a real street. I also speak at conferences about reliable AI agents, and I am open to AI engineer and research roles.
+Computer vision, robotics and AI engineer with a PhD in artificial intelligence. My research was published at IEEE ICRA, a top robotics conference. I train neural networks for detection, segmentation and pose estimation, and I have deployed perception methods on robot arms with ROS. I also build LLM applications with RAG and AI agents, and I speak about AI solutions at international conferences. I am available immediately, mobile across France, and open to remote work, in English or French.
 
 <img src="assets/numbers.svg" width="100%" alt="3 years of PhD research, 6 research papers, 10 conferences, 8 countries">
 
