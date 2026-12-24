@@ -83,22 +83,6 @@ My PhD research covers 3D computer vision, visual tracking, localization, visual
 
 <img src="assets/toolbox.svg" width="100%" alt="Vision and 3D: 3D building reconstruction, 2D/3D alignment, semantic segmentation, 360° vision, LiDAR point clouds, visual tracking, 6D pose estimation, OpenCV. ML and AI: PyTorch, TensorFlow, deep learning, LSTM and GRU, LLM applications, RAG with LangChain, AI agents with Google ADK, Gaussian processes. Robotics: ROS, Franka Emika Panda, PyBullet, visuo-tactile sensing, mobile robotics, vision-based control. Software: Python, JavaScript, React, Angular, Git, Linux, Google Cloud, Gradio.">
 
-<img src="assets/h-path.svg" width="100%" alt="Path">
-
-| When | Role | Where | What I did |
-|:--|:--|:--|:--|
-| 2023 to 2026 | Doctoral researcher | CIAD Lab, UTBM, Montbéliard | Built an end-to-end pipeline for 2D/3D alignment, 3D building reconstruction and semantic enrichment from camera and LiDAR data on the MOBILITECH platform. |
-| 2024 to 2026 | Teaching fellow | UTBM, Belfort | Taught image processing, mobile robotics and vision-based control to engineering students. |
-| 2023 | Computer vision and robotics engineer | ImViA Lab, Le Creusot | Fused tactile and visual data with LSTM and GRU models, then moved them from PyBullet to a real Franka Emika Panda arm on ROS. |
-| 2021 | Web and mobile app developer | Career Orientation and Readiness, Beirut | Built web interfaces and single-page apps with React and Angular. |
-
-| Years | Degree | School |
-|:--|:--|:--|
-| 2023 to 2026 | PhD in computer science | UTBM, CIAD Lab, France. Supervised by Dr. Nathan Crombez, Jocelyn Buisson and Prof. Yassine Ruichek. |
-| 2025 to now | Data science and AI engineering | Turing College, full scholarship |
-| 2021 to 2023 | MSc in computer vision and robotics (VIBOT) | Université Bourgogne Europe, Le Creusot |
-| 2018 to 2021 | BSc in computer engineering | Lebanese International University, Beirut |
-
 <img src="assets/h-talks.svg" width="100%" alt="Talks">
 
 <img src="assets/talks.svg" width="100%" alt="2026 talks: Build Stuff in Vilnius, FOST and Apidays in Paris, iSAQB Software Architecture Gathering in Berlin, IEEE ICRA in Vienna. Also on stage at Voxxed Days Luxembourg, Apidays Munich, DutchAICon, JCON OpenBlend Slovenia, Apidays Paris 2025 and GreenIO 2023.">
