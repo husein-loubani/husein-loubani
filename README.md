@@ -47,10 +47,11 @@ My PhD research covers 3D computer vision, visual tracking, localization, visual
 ### AI engineering
 
 <p align="center">
+  <a href="https://github.com/husein-loubani/fitcoach-agent"><img src="assets/project-fitcoach.svg" width="49.5%" alt="FitCoach Agent: AI coaching agent where a person approves each change. It ended 100% of test check-ins correctly, a chatbot 72%."></a>
   <a href="https://github.com/husein-loubani/ai-act-assistant"><img src="assets/project-lexact.svg" width="49.5%" alt="LexAct: RAG assistant that answers questions on the EU AI Act and cites the law behind each answer."></a>
-  <a href="https://github.com/husein-loubani/interview-practice-app"><img src="assets/project-interviewlab.svg" width="49.5%" alt="InterviewLab: Voice AI interviewer that runs typed or spoken mock interviews, scores answers and corrects factual errors."></a>
 </p>
 <p align="center">
+  <a href="https://github.com/husein-loubani/interview-practice-app"><img src="assets/project-interviewlab.svg" width="49.5%" alt="InterviewLab: Voice AI interviewer that runs typed or spoken mock interviews, scores answers and corrects factual errors."></a>
   <a href="https://github.com/husein-loubani/research-paper-triage"><img src="assets/project-triage.svg" width="49.5%" alt="PaperScout: Two AI agents search arXiv, rank recent papers on a topic and summarize the top five."></a>
 </p>
 
