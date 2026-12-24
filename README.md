@@ -1,7 +1,7 @@
-<a href="https://husein-loubani.github.io/"><img src="assets/banner.svg" width="100%" alt="Hussein Loubani, AI engineer for 3D vision and robotics. A LiDAR sweep builds a point cloud city, then 3D building models draw over it."></a>
+<a href="https://husein-loubani.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Hussein Loubani, AI engineer for 3D vision and robotics. A LiDAR sweep builds a point cloud city, then 3D building models draw over it."></a>
 
 <p align="center">
-  <a href="https://husein-loubani.github.io/"><img alt="Website" src="https://img.shields.io/badge/Website-0B0D0A?style=for-the-badge&logo=googlechrome&logoColor=97BF0D"></a>
+  <a href="https://husein-loubani.vercel.app/"><img alt="Website" src="https://img.shields.io/badge/Website-0B0D0A?style=for-the-badge&logo=googlechrome&logoColor=97BF0D"></a>
   <a href="https://www.linkedin.com/in/hussein-loubani/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B0D0A?style=for-the-badge&logo=linkedin&logoColor=97BF0D"></a>
   <a href="https://scholar.google.com/citations?user=xvFTA5UAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-0B0D0A?style=for-the-badge&logo=googlescholar&logoColor=97BF0D"></a>
   <a href="https://orcid.org/0009-0005-0228-649X"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0B0D0A?style=for-the-badge&logo=orcid&logoColor=97BF0D"></a>
@@ -36,7 +36,7 @@ My PhD follows one path from raw sensor data to a city you drive through in simu
 |:--|:--|:--|:--|
 | 2026 | <a href="https://doi.org/10.3390/rs18234033">LoD2 3D Building Reconstruction: A Review of Traditional, Deep Learning, and Hybrid Methods</a><br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | Remote Sensing (MDPI) | Published |
 | 2026 | Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions<br><sub>H. Loubani and co-authors · <a href="https://github.com/husein-loubani/SEGMVVS-360">code</a></sub> | IEEE ICRA 2026, Vienna | Presented |
-| 2027 | GEAR: aligning real panoramas with 3D city models<br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | VISAPP 2027 | Under review |
+| 2027 | GEAR: aligning real panoramas with 3D city models<br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | VISAPP 2027 | Accepted, short paper |
 | 2026 | Active learning for organic photovoltaics<br><sub>M. Almalki, H. Loubani, Y.-A. Chapuis</sub> | Manuscript for ACS Omega | In preparation |
 
 <img src="assets/h-projects.svg" width="100%" alt="Projects">
