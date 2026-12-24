@@ -12,7 +12,7 @@
 
 I am an AI engineer with a PhD in 3D computer vision from CIAD Lab at UTBM in France. My thesis built a pipeline turning 360° images and LiDAR scans into virtual cities, so autonomous vehicles train and test there before they reach a real street. I also speak at conferences about reliable AI agents, and I am open to AI engineer and research roles.
 
-<img src="assets/numbers.svg" width="100%" alt="3 years of PhD research, 2 peer-reviewed papers, 8 conference talks, 6 countries on stage">
+<img src="assets/numbers.svg" width="100%" alt="3 years of PhD research, 6 research papers, 10 conferences, 8 countries">
 
 <img src="assets/h-research.svg" width="100%" alt="Research">
 
