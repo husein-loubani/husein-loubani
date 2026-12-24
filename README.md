@@ -81,17 +81,17 @@ My PhD research covers 3D computer vision, visual tracking, localization, visual
 
 <img src="assets/h-toolbox.svg" width="100%" alt="Toolbox">
 
-<img src="assets/toolbox.svg" width="100%" alt="Vision and 3D: 3D building reconstruction, 2D/3D alignment, semantic segmentation, 360° vision, LiDAR point clouds, visual tracking, 6D pose estimation, OpenCV. ML and AI: PyTorch, TensorFlow, deep learning, LSTM and GRU, LLM applications, RAG with LangChain, AI agents with Google ADK, Gaussian processes. Robotics: ROS, Franka Emika Panda, PyBullet, visuo-tactile sensing, mobile robotics, vision-based control. Software: Python, JavaScript, React, Angular, Git, Linux, Google Cloud, Gradio.">
+<img src="assets/toolbox.svg" width="100%" alt="Toolbox. Computer vision and perception: Object detection, Semantic segmentation, Visual tracking, 6-DoF pose estimation, Visual localization, Camera calibration, 3D geometry, LiDAR point clouds, Sensor fusion, Image processing, OpenCV, Open3D, PCL, ViSP. Machine learning and deep learning: Reinforcement learning, Active learning, Bayesian optimization, Gaussian processes, Foundation models, PyTorch, PyTorch Lightning, TensorFlow, scikit-learn, NumPy, CNNs, RNNs, Transformers, DINOv2, CLIP. Generative AI: LLMs, RAG, AI agents, Prompt engineering, LangChain, LangGraph, pgvector, ChromaDB, OpenAI API, Anthropic API, Gemini API, Hugging Face. Robotics and simulation: ROS 1 and ROS 2, Visual servoing, Mobile robotics, Manipulation, Franka FR3 and Panda, Isaac Sim, Isaac Lab, CARLA, Unity, PyBullet, Simulink, Synthetic data, Sim-to-real. Optimization and deployment: Model quantization, Model compression, CUDA, Docker, Kubernetes, FastAPI, MLflow, Weights &amp; Biases, GitHub Actions, AWS, GCP. Development: Python, C++, C#, CMake, Qt, Git, Linux.">
 
 <img src="assets/h-talks.svg" width="100%" alt="Talks">
 
-<img src="assets/talks.svg" width="100%" alt="2026 talks: Build Stuff in Vilnius, FOST and Apidays in Paris, iSAQB Software Architecture Gathering in Berlin, IEEE ICRA in Vienna. Also on stage at Voxxed Days Luxembourg, Apidays Munich, DutchAICon, JCON OpenBlend Slovenia, Apidays Paris 2025 and GreenIO 2023.">
+<img src="assets/talks.svg" width="100%" alt="Conference talks in 2026: Build Stuff Vilnius, Apidays Paris, iSAQB Software Architecture Gathering Berlin and IEEE ICRA Vienna. Also on stage at GenerationAI Paris, Voxxed Days Luxembourg, Apidays Munich, DutchAICon Amsterdam, MakeIT / JCON OpenBlend Slovenia and GreenIO London.">
 
-I am also lead organizer and co-founder of GDG on Campus UTBM, and I helped select talks for DevFest Dijon.
+I am also co-founder and lead organizer of Google Developer Group on Campus UTBM, and a contributor to DevFest Dijon 2026.
 
 <img src="assets/h-contact.svg" width="100%" alt="Contact">
 
-I am open to AI engineer and research roles in 3D vision, perception and AI agents. Write to me at <a href="mailto:hussein_lobs@outlook.com">hussein_lobs@outlook.com</a> or on <a href="https://www.linkedin.com/in/hussein-loubani/">LinkedIn</a>.
+I am available immediately for computer vision, robotics and AI roles, in France or remote. Write to me at <a href="mailto:hussein_lobs@outlook.com">hussein_lobs@outlook.com</a> or on <a href="https://www.linkedin.com/in/hussein-loubani/">LinkedIn</a>.
 
 <p align="center">
   <picture>
