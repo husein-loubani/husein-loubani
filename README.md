@@ -73,7 +73,7 @@ My PhD research covers 3D computer vision, visual tracking, localization, visual
 ### Robotics
 
 <p align="center">
-  <a href="https://github.com/husein-loubani/franka-pose-estimation"><img src="assets/project-franka.svg" width="49.5%" alt="TactileGrasp: MSc thesis: vision and touch detect slip on a Franka arm with over 90% accuracy, against about 75% with vision alone."></a>
+  <a href="https://github.com/husein-loubani/franka-pose-estimation"><img src="assets/project-franka.svg" width="49.5%" alt="TactileGrasp: MSc thesis: touch and vision locate a held object with less than half the position error of touch alone."></a>
   <a href="https://github.com/husein-loubani/Lidar-Super-Resolution-for-Ground-Vehicles"><img src="assets/project-lidar.svg" width="49.5%" alt="LiDAR Boost: A CNN trained on CARLA simulator data makes sparse LiDAR scans denser, and it is connected to ROS."></a>
 </p>
 
