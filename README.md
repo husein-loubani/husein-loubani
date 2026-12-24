@@ -16,7 +16,7 @@ Computer vision, robotics and AI engineer with a PhD in artificial intelligence.
 
 <img src="assets/h-research.svg" width="100%" alt="Research">
 
-My PhD follows one path from raw sensor data to a city you drive through in simulation. The figure below is the graphical abstract of the thesis, and each step runs in order.
+My PhD research covers 3D computer vision, visual tracking, localization, visual servoing, 360° vision and semantic segmentation. The figure shows how the thesis goes from street scans to a virtual city where autonomous vehicles train and test.
 
 <img src="assets/graphical-abstract.svg" width="100%" alt="Graphical abstract: scan the street with a 360° camera and a LiDAR, segment every point, reconstruct 3D building models, and simulate a virtual city for autonomous vehicles.">
 
@@ -25,7 +25,7 @@ My PhD follows one path from raw sensor data to a city you drive through in simu
   <a href="#publications"><img src="assets/research-review.svg" width="49.5%" alt="Remote Sensing 2026: reviewing 3D building reconstruction"></a>
 </p>
 <p align="center">
-  <a href="#publications"><img src="assets/research-gear.svg" width="49.5%" alt="VISAPP 2027: aligning panoramas with 3D buildings"></a>
+  <a href="#publications"><img src="assets/research-gear.svg" width="49.5%" alt="VISAPP 2027: more stable visual servoing with GEAR"></a>
   <a href="https://github.com/husein-loubani/franka-pose-estimation"><img src="assets/research-tactile.svg" width="49.5%" alt="MSc thesis: detecting slip from touch and vision"></a>
 </p>
 
