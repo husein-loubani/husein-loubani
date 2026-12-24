@@ -22,36 +22,61 @@ My PhD research covers 3D computer vision, visual tracking, localization, visual
 
 <p align="center">
   <a href="https://github.com/husein-loubani/SEGMVVS-360"><img src="assets/research-tracking.svg" width="49.5%" alt="ICRA 2026: tracking 360° cameras in city models"></a>
-  <a href="#publications"><img src="assets/research-review.svg" width="49.5%" alt="Remote Sensing 2026: reviewing 3D building reconstruction"></a>
+  <a href="#publications"><img src="assets/research-gear.svg" width="49.5%" alt="VISAPP 2027: more stable visual servoing with GEAR"></a>
 </p>
 <p align="center">
-  <a href="#publications"><img src="assets/research-gear.svg" width="49.5%" alt="VISAPP 2027: more stable visual servoing with GEAR"></a>
+  <a href="https://doi.org/10.3390/rs18234033"><img src="assets/research-review.svg" width="49.5%" alt="Remote Sensing 2026: reviewing 3D building reconstruction"></a>
+  <a href="#publications"><img src="assets/research-acs.svg" width="49.5%" alt="ACS Omega 2026: active learning for organic solar cells"></a>
+</p>
+<p align="center">
   <a href="https://github.com/husein-loubani/franka-pose-estimation"><img src="assets/research-tactile.svg" width="49.5%" alt="MSc thesis: detecting slip from touch and vision"></a>
 </p>
 
 <a id="publications"></a>
 <img src="assets/h-papers.svg" width="100%" alt="Publications">
 
-| Year | Paper | Venue | Status |
-|:--|:--|:--|:--|
-| 2026 | <a href="https://doi.org/10.3390/rs18234033">LoD2 3D Building Reconstruction: A Review of Traditional, Deep Learning, and Hybrid Methods</a><br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | Remote Sensing (MDPI) | Published |
-| 2026 | Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions<br><sub>H. Loubani and co-authors · <a href="https://github.com/husein-loubani/SEGMVVS-360">code</a></sub> | IEEE ICRA 2026, Vienna | Presented |
-| 2027 | GEAR: aligning real panoramas with 3D city models<br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | VISAPP 2027 | Accepted, short paper |
-| 2026 | Active learning for organic photovoltaics<br><sub>M. Almalki, H. Loubani, Y.-A. Chapuis</sub> | Manuscript for ACS Omega | In preparation |
+| Year | Paper | Venue |
+|:--|:--|:--|
+| 2026 | <b>Semantic Equirectangular Visual Tracking in Lightweight 3D Building Reconstructions</b><br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek · <a href="https://github.com/husein-loubani/SEGMVVS-360/blob/HEAD/docs/SEGMVVS360_ICRA2026.pdf">paper</a> · <a href="https://github.com/husein-loubani/SEGMVVS-360">code</a></sub> | IEEE International Conference on Robotics and Automation (ICRA) |
+| 2027 | <b>GEAR: Gaussian Extent Adaptive Regulator for Gaussian Mixture-Based Visual Servoing</b><br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek</sub> | International Conference on Computer Vision Theory and Applications (VISAPP) |
+| 2026 | <b>LoD2 3D Building Reconstruction: A Review of Traditional, Deep Learning, and Hybrid Methods</b><br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek · <a href="https://doi.org/10.3390/rs18234033">paper</a></sub> | Remote Sensing (MDPI) |
+| 2026 | <b>An AI-Based Optimization Approach Using Active Learning for Efficient Small-Data Experimentation in Organic Photovoltaics</b><br><sub>M. Almalki, H. Loubani, N. Lachiche, Y. A. Chapuis</sub> | ACS Omega |
 
 <img src="assets/h-projects.svg" width="100%" alt="Projects">
 
+### AI engineering
+
 <p align="center">
-  <a href="https://github.com/husein-loubani/SEGMVVS-360"><img src="assets/project-segmvvs.svg" width="49.5%" alt="SEGMVVS-360: code for my ICRA 2026 paper on 360° visual tracking in lightweight 3D building models"></a>
-  <a href="https://github.com/husein-loubani/research-paper-triage"><img src="assets/project-triage.svg" width="49.5%" alt="research-paper-triage: an AI agent built with Google ADK and Gemini to rank arXiv papers"></a>
+  <a href="https://github.com/husein-loubani/ai-act-assistant"><img src="assets/project-lexact.svg" width="49.5%" alt="LexAct: RAG assistant that answers questions on the EU AI Act and cites the law behind each answer."></a>
+  <a href="https://github.com/husein-loubani/interview-practice-app"><img src="assets/project-interviewlab.svg" width="49.5%" alt="InterviewLab: Voice AI interviewer that runs typed or spoken mock interviews, scores answers and corrects factual errors."></a>
 </p>
 <p align="center">
-  <a href="https://github.com/husein-loubani/driving-scene-multitask"><img src="assets/project-driving.svg" width="49.5%" alt="driving-scene-multitask: traffic sign detection and road segmentation in one network"></a>
-  <a href="https://github.com/husein-loubani/franka-pose-estimation"><img src="assets/project-franka.svg" width="49.5%" alt="franka-pose-estimation: visuo-tactile slip detection on a Franka arm"></a>
+  <a href="https://github.com/husein-loubani/research-paper-triage"><img src="assets/project-triage.svg" width="49.5%" alt="PaperScout: Two AI agents search arXiv, rank recent papers on a topic and summarize the top five."></a>
+</p>
+
+### Computer vision
+
+<p align="center">
+  <a href="https://github.com/husein-loubani/SEGMVVS-360"><img src="assets/project-segmvvs.svg" width="49.5%" alt="SEGMVVS-360: Code of my ICRA 2026 paper: semantic visual tracking of 360° images in lightweight 3D city models."></a>
+  <a href="https://github.com/husein-loubani/driving-scene-multitask"><img src="assets/project-driving.svg" width="49.5%" alt="RoadSense: One network detects traffic signs and segments the road in 24.9 ms per frame, tested in a town it never saw."></a>
 </p>
 <p align="center">
-  <a href="https://github.com/husein-loubani/Lidar-Super-Resolution-for-Ground-Vehicles"><img src="assets/project-lidar.svg" width="49.5%" alt="Lidar-Super-Resolution: a CNN turns sparse LiDAR scans into dense ones"></a>
-  <a href="https://github.com/husein-loubani/casting-defect-inspection"><img src="assets/project-casting.svg" width="49.5%" alt="casting-defect-inspection: classical image processing for quality control"></a>
+  <a href="https://github.com/husein-loubani/bird-species-classification"><img src="assets/project-birdid.svg" width="49.5%" alt="BirdID: Fine-tuned DINOv2 recognizes 555 bird classes with 90.7% accuracy, against 68.5% for ResNet-50."></a>
+  <a href="https://github.com/husein-loubani/casting-defect-inspection"><img src="assets/project-casting.svg" width="49.5%" alt="CastInspect: Classical image processing and an SVM find casting defects with 99.4% accuracy on 520 test images."></a>
+</p>
+
+### Robotics
+
+<p align="center">
+  <a href="https://github.com/husein-loubani/franka-pose-estimation"><img src="assets/project-franka.svg" width="49.5%" alt="TactileGrasp: MSc thesis: vision and touch detect slip on a Franka arm with over 90% accuracy, against about 75% with vision alone."></a>
+  <a href="https://github.com/husein-loubani/Lidar-Super-Resolution-for-Ground-Vehicles"><img src="assets/project-lidar.svg" width="49.5%" alt="LiDAR Boost: A CNN trained on CARLA simulator data makes sparse LiDAR scans denser, and it is connected to ROS."></a>
+</p>
+
+### Data science
+
+<p align="center">
+  <a href="https://github.com/husein-loubani/portugal-housing-prediction"><img src="assets/project-homevalue.svg" width="49.5%" alt="HomeValue: House price prediction API with LightGBM, trained on Portuguese listings and deployed on Google Cloud Run."></a>
+  <a href="https://github.com/husein-loubani/nvda-regimes-rl"><img src="assets/project-marketregimes.svg" width="49.5%" alt="MarketRegimes: Three market regimes found in NVIDIA prices, and trading agents tested against buy and hold."></a>
 </p>
 
 <img src="assets/h-toolbox.svg" width="100%" alt="Toolbox">
