@@ -42,6 +42,10 @@ My PhD research covers 3D computer vision, visual tracking, localization, visual
 | 2026 | <b>LoD2 3D Building Reconstruction: A Review of Traditional, Deep Learning, and Hybrid Methods</b><br><sub>H. Loubani, N. Crombez, J. Buisson, Y. Ruichek · <a href="https://doi.org/10.3390/rs18234033">paper</a></sub> | Remote Sensing (MDPI) |
 | 2026 | <b>An AI-Based Optimization Approach Using Active Learning for Efficient Small-Data Experimentation in Organic Photovoltaics</b><br><sub>M. Almalki, H. Loubani, N. Lachiche, Y. A. Chapuis</sub> | ACS Omega |
 
+| Year | PhD thesis | University |
+|:--|:--|:--|
+| 2026 | <b>Aligning Real Images with Lightweight City Models to Build Virtual Environments for Autonomous Vehicles</b><br><sub>H. Loubani</sub> | University of Technology Belfort-Montbéliard (UTBM) |
+
 <img src="assets/h-projects.svg" width="100%" alt="Projects">
 
 ### AI engineering
