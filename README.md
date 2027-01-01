@@ -44,7 +44,7 @@ My PhD research covers 3D computer vision, visual tracking, localization, visual
 
 | Year | PhD thesis | University |
 |:--|:--|:--|
-| 2026 | <b>Aligning Real Images with Lightweight City Models to Build Virtual Environments for Autonomous Vehicles</b><br><sub>H. Loubani</sub> | University of Technology Belfort-Montbéliard (UTBM) |
+| 2026 | <b>Aligning Real Images with Lightweight City Models to Build Virtual Environments for Autonomous Vehicles</b><br><sub>H. Loubani · <a href="https://husein-loubani.vercel.app/phd-presentation">slides and videos</a> · <a href="https://husein-loubani.vercel.app/slides/Hussein-Loubani-PhD-presentation.pdf">PDF</a></sub> | University of Technology Belfort-Montbéliard (UTBM) |
 
 <img src="assets/h-projects.svg" width="100%" alt="Projects">
 
